@@ -1,0 +1,2 @@
+{"input":{"layer":"S-BEAM","dz":0,"span_mm":6000},"output":{"role":"beam","why":"layer+planarity+span"}}
+{"input":{"layer":"S-COL","dz":3000,"span_mm":3000},"output":{"role":"column","why":"layer+verticality"}}

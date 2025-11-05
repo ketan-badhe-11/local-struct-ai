@@ -1,0 +1,8 @@
+{
+  "S-BEAM": "beam",
+  "BEAM": "beam",
+  "S-COL": "column",
+  "COLUMN": "column",
+  "GRID": "grid",
+  "A-AXIS": "grid"
+}

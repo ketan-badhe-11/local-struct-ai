@@ -1,0 +1,8 @@
+ezdxf
+ifcopenshell
+shapely
+pydantic
+faiss-cpu
+sentence-transformers
+llama-cpp-python
+numpy

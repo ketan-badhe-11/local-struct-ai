@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.ifc
+*.log
+kb.index
+kb_text.json
+data/
+out/
+models/llm/*
